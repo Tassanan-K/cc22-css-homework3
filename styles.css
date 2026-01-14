@@ -13,7 +13,7 @@
     display: flex;
     justify-content: space-between;
     position: relative;
-    border: lightgrey solid;
+    border: 1px lightgrey solid;
     border-bottom: none;
     border-right: none;
 }
@@ -80,15 +80,16 @@
 }
 
 input {
-    border: solid;
+    border: 1px solid;
     border-color: lightgrey;
     border-radius: 20px;
     width: 370px;
     height: 20px;
-    display: flex;
     position: absolute;
     top: 9px;
     left: -80px;
+    font-size: 12px;
+    padding: 8px;
 }
 
 .mic {
